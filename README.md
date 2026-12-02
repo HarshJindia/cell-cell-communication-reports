@@ -30,3 +30,7 @@ python run_demo.py
 ## Scope
 
 This is a downstream reporting utility, not a NicheNet reimplementation or a ligand–target inference engine. The original research-specific inputs, interaction resources and results are not included. Scores from different upstream models or experiments should not be interpreted as directly comparable without validation.
+
+## Development history
+
+The underlying research workflow predates this public repository. Related original analysis scripts in the HPC source archive have recorded last-modified dates of **November 4, 2026**. The portable implementation, synthetic demonstration and documentation were prepared for public release on **December 2, 2026**. Git commits record the portfolio publication and refactoring rather than the dates of the original research. Archive timestamps indicate recorded source-file modification dates, not a complete version history.
