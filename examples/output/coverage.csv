@@ -1,0 +1,5 @@
+sender,Group A,Group B,Group C,Group D
+Group A,True,True,True,True
+Group B,True,True,False,True
+Group C,True,True,True,True
+Group D,True,True,True,True
