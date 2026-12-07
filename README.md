@@ -1,6 +1,6 @@
 # Cell–cell communication result reporting
 
-Quality control and visualization of **precomputed** communication summaries. This workflow focuses on reliable table handling and transparent presentation of directional group-to-group scores.
+This workflow takes an existing communication summary table and checks it before making a heatmap. It uses precomputed scores, rather than running the upstream analysis again.
 
 ![Synthetic communication summary](examples/output/overview.svg)
 
@@ -29,8 +29,8 @@ python run_demo.py
 
 ## Scope
 
-This is a downstream reporting utility, not a NicheNet reimplementation or a ligand–target inference engine. The original research-specific inputs, interaction resources and results are not included. Scores from different upstream models or experiments should not be interpreted as directly comparable without validation.
+The code is for reporting existing results. It does not infer interactions or implement NicheNet. The example uses simulated group labels; the original research inputs, resources and results are not included. Scores from different experiments or upstream methods need to be checked before comparing them.
 
-## Development history
+## Source notes
 
-The underlying research workflow predates this public repository. Related original analysis scripts in the HPC source archive have recorded last-modified dates of **November 4, 2026**. The portable implementation, synthetic demonstration and documentation were prepared for public release on **December 2, 2026**. Git commits record the portfolio publication and refactoring rather than the dates of the original research. Archive timestamps indicate recorded source-file modification dates, not a complete version history.
+This example was adapted from earlier HPC workflows and uses public or simulated inputs. The [source history](historical-source/README.md) records the original file timestamps; Git commits record the public release.
